@@ -10,8 +10,8 @@
 * [[План проекта]]
 * [[Диаграмма Ганта]]
 * [[Процесс разработки]]
+* [[Проектирование базы данных]]
 * [[Моделирование поведения]]
-* [Лабораторная № 4 — база данных трекера полезных привычек](https://github.com/scorpochabro-solo/habit-tracker-lab4/wiki)
 * [Задачи по ТЗ (Issues)](https://github.com/scorpochabro-solo/interview-tracker-srs/issues)
 
 ## Реализация
